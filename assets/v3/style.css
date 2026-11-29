@@ -517,3 +517,9 @@ p,li,dd,summary{text-wrap:pretty}
 .t--blue,.t--blue p,.t--blue h3,.t--blue small,.t--blue li,.t--blue .plan__per,.t--intro p,.btn--ghost-light{color:#fff}
 .t--blue .store small{color:var(--ink-2)}
 .sub,.sub small,.sub__row,.sub__row b{color:#fff}
+
+/* демо-версия приложения: единственная рабочая кнопка блока — выделена */
+.store.store--demo{background:var(--navy);color:#fff}
+.t--blue .store.store--demo small{color:#fff}
+.store--demo:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.app__note{margin:-24px 0 0;max-width:46ch;color:#fff;font-size:15px;line-height:1.45}
