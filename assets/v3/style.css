@@ -523,3 +523,13 @@ p,li,dd,summary{text-wrap:pretty}
 .t--blue .store.store--demo small{color:#fff}
 .store--demo:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .app__note{margin:-24px 0 0;max-width:46ch;color:#fff;font-size:15px;line-height:1.45}
+
+/* переключатель языка: Рус · Қаз · Eng (в шапке и в мобильном меню) */
+.lang{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--hair);border-radius:999px;background:#fff}
+.lang a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;min-width:46px;padding:0 10px;border-radius:999px;font:700 14px/1 var(--body);text-decoration:none;color:var(--ink-2)}
+.lang a:hover{color:var(--navy)}
+.lang a[aria-current]{background:var(--navy);color:#fff}
+.lang a:focus-visible{outline:3px solid var(--vs);outline-offset:2px}
+.mnav .lang{justify-self:start;margin-bottom:4px}
+.mnav .lang a{min-height:48px;min-width:56px;padding:0 14px;border:0;border-radius:999px;background:transparent;font:700 16px/1 var(--body);letter-spacing:0}
+.mnav .lang a[aria-current]{background:var(--navy);color:#fff}
