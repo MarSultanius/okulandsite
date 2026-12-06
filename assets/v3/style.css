@@ -533,3 +533,6 @@ p,li,dd,summary{text-wrap:pretty}
 .mnav .lang{justify-self:start;margin-bottom:4px}
 .mnav .lang a{min-height:48px;min-width:56px;padding:0 14px;border:0;border-radius:999px;background:transparent;font:700 16px/1 var(--body);letter-spacing:0}
 .mnav .lang a[aria-current]{background:var(--navy);color:#fff}
+
+/* Ссылка на демо в шапке: на 1080–1279 px места не хватает (особенно на казахском) — там демо есть ниже на странице */
+@media (max-width:1279px){.hdr__demo{display:none}}
