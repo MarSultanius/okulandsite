@@ -1,4 +1,11 @@
 (function () {
+  /* тексты, которые пишет скрипт: язык страницы — из <html lang> (ru | kk | en) */
+  var T = {
+    ru: { open: 'Открыть меню', close: 'Закрыть меню', visits: '12 посещений в месяц', shared: 'Общий лимит на всех детей' },
+    kk: { open: 'Мәзірді ашу', close: 'Мәзірді жабу', visits: 'Айына 12 сабақ', shared: 'Барлық балаға ортақ лимит' },
+    en: { open: 'Open menu', close: 'Close menu', visits: '12 visits a month', shared: 'One shared limit for all children' }
+  }[document.documentElement.lang] || null;
+  T = T || { open: 'Открыть меню', close: 'Закрыть меню', visits: '12 посещений в месяц', shared: 'Общий лимит на всех детей' };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var phone = window.matchMedia('(max-width: 720px)');
 
@@ -61,7 +68,7 @@
   var mnav = document.getElementById('mnav');
   function setMenu(open) {
     burger.setAttribute('aria-expanded', open);
-    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    burger.setAttribute('aria-label', open ? T.close : T.open);
     mnav.hidden = !open;
     document.body.style.overflow = open ? 'hidden' : '';
   }
@@ -83,7 +90,7 @@
         var m = +el.dataset.m; el.textContent = fmt(Math.round(p[m] / m / 10) * 10);
       });
       document.querySelectorAll('[data-p3]').forEach(function (el) { el.textContent = fmt(p[3]); });
-      document.querySelectorAll('[data-v]').forEach(function (el) { el.textContent = b.dataset.plan === 'kids' ? '12 посещений в месяц' : 'Общий лимит на всех детей'; });
+      document.querySelectorAll('[data-v]').forEach(function (el) { el.textContent = b.dataset.plan === 'kids' ? T.visits : T.shared; });
       document.querySelectorAll('[data-s]').forEach(function (el) { el.textContent = Math.round((1 - p[12] / (p[1] * 12)) * 100); });
     });
   });
