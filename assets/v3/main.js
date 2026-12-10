@@ -105,13 +105,20 @@
 /* фото: человек всегда в центре плитки, какой бы ни была её форма (data-c = центр человека в долях кадра) */
 (function () {
   var imgs = [].slice.call(document.querySelectorAll('img[data-c]'));
-  function focus(img) {
-    var c = img.dataset.c.split(' ').map(Number), W = img.naturalWidth, H = img.naturalHeight, w = img.clientWidth, h = img.clientHeight;
-    if (!W || !w || !h) return;
-    var s = Math.max(w / W, h / H), dw = W * s - w, dh = H * s - h;
-    var pos = function (p, full, view, d) { return d > 0 ? Math.min(1, Math.max(0, (p * full * s - view / 2) / d)) * 100 : 50; };
-    img.style.objectPosition = pos(c[0], W, w, dw).toFixed(1) + '% ' + pos(c[1], H, h, dh).toFixed(1) + '%';
+  // сначала читаем все размеры, потом пишем стили: без принудительной перекомпоновки
+  function focusAll(list) {
+    var res = list.map(function (img) {
+      var c = img.dataset.c.split(' ').map(Number), W = img.naturalWidth, H = img.naturalHeight, w = img.clientWidth, h = img.clientHeight;
+      if (!W || !w || !h) return null;
+      var s = Math.max(w / W, h / H), dw = W * s - w, dh = H * s - h;
+      var pos = function (p, full, view, d) { return d > 0 ? Math.min(1, Math.max(0, (p * full * s - view / 2) / d)) * 100 : 50; };
+      return pos(c[0], W, w, dw).toFixed(1) + '% ' + pos(c[1], H, h, dh).toFixed(1) + '%';
+    });
+    list.forEach(function (img, i) { if (res[i]) img.style.objectPosition = res[i]; });
   }
-  imgs.forEach(function (img) { if (img.complete) focus(img); else img.addEventListener('load', function () { focus(img); }); });
-  var t; window.addEventListener('resize', function () { cancelAnimationFrame(t); t = requestAnimationFrame(function () { imgs.forEach(focus); }); });
+  var t;
+  function schedule() { cancelAnimationFrame(t); t = requestAnimationFrame(function () { focusAll(imgs); }); }
+  imgs.forEach(function (img) { if (!img.complete) img.addEventListener('load', schedule); });
+  schedule();
+  window.addEventListener('resize', schedule);
 })();

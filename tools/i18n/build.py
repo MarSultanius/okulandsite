@@ -1,4 +1,4 @@
-"""Собирает kk/index.html и en/index.html из русской index.html по словарям kk.json / en.json.
+"""Встраивает style.css в index.html и собирает kk/index.html и en/index.html из русской index.html по словарям kk.json / en.json.
 
 Запуск из корня сайта:  python tools/i18n/build.py
   --list   показать все русские фразы страницы (для пополнения словарей)
@@ -93,8 +93,20 @@ def build(lang, src):
     return list(dict.fromkeys(miss)), left
 
 
+def inline_css(src):
+    """Встраивает assets/v3/style.css в <style id="css"> — без запроса, блокирующего отрисовку (PageSpeed)."""
+    css = io.open(os.path.join(ROOT, 'assets', 'v3', 'style.css'), encoding='utf-8').read()
+    css = css.replace('url(fonts/', 'url(/assets/v3/fonts/').replace('url(../img/', 'url(/assets/img/')
+    tag = '<style id="css">' + css.strip() + '</style>'
+    src, n = re.subn(r'<link rel="stylesheet" href="assets/v3/style\.css[^"]*">|<style id="css">.*?</style>',
+                     lambda m: tag, src, count=1, flags=re.S)
+    assert n == 1, 'не нашёл стили в index.html'
+    io.open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8', newline='\n').write(src)
+    return src
+
+
 def main():
-    src = io.open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    src = inline_css(io.open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read())
     if '--list' in sys.argv:
         print(json.dumps(segments(src), ensure_ascii=False, indent=1))
         return 0
