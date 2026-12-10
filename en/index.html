@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>OkuLand — one pass for kids' clubs and classes</title>
-<meta name="description" content="One OkuLand pass for clubs and classes for children aged 4 to 17: sport, swimming, dance, music, science and arts at verified studios in Aktobe.">
+<title>OkuLand — one pass for all clubs and classes</title>
+<meta name="description" content="One OkuLand pass for clubs and classes for kids and adults: sports, swimming, dance, music, science and arts in verified studios in Aktobe.">
 <meta name="theme-color" content="#007ACC">
 <link rel="icon" href="../assets/img/brand/favicon-32.png" sizes="32x32">
 <link rel="icon" href="../assets/img/brand/okuland-symbol-blue.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/brand/apple-touch-icon.png">
 <link rel="preload" href="../assets/v3/fonts/nunito-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/v3/style.css?v=8">
+<link rel="preload" href="../assets/v3/fonts/nunito-sans-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v3/style.css?v=11">
 <link rel="canonical" href="https://okuland.app/en/">
 <link rel="alternate" hreflang="ru" href="https://okuland.app/">
 <link rel="alternate" hreflang="kk" href="https://okuland.app/kk/">
@@ -60,13 +61,13 @@
       <span class="word__half">Oku</span>
       <span class="pill" id="pill">
         <span class="pill__line"></span>
-        <img src="../assets/img/photos/football-team.webp" alt="" data-name="Football" style="--fp:50% 68%" class="is-on">
-        <img src="../assets/img/photos/basketball-kid.webp" alt="" data-name="Basketball" style="--fp:50% 58%" loading="lazy">
-        <img src="../assets/img/photos/codex-laptop.webp" alt="" data-name="Coding" style="--fp:40% 42%" loading="lazy">
-        <img src="../assets/img/photos/skating.webp" alt="" data-name="Figure skating" style="--fp:50% 50%" loading="lazy">
-        <img src="../assets/img/photos/music-band.webp" alt="" data-name="Music" style="--fp:50% 40%" loading="lazy">
-        <img src="../assets/img/photos/karate.webp" alt="" data-name="Karate" style="--fp:50% 42%" loading="lazy">
-        <img src="../assets/img/photos/gymnastics-horse.webp" alt="" data-name="Gymnastics" style="--fp:50% 45%" loading="lazy">
+        <img data-c="0.65 0.35" src="../assets/img/photos/football-team.webp" srcset="../assets/img/photos/football-team-640.webp 640w, ../assets/img/photos/football-team.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="675" alt="" data-name="Football" style="--fp:65% 35%" class="is-on" fetchpriority="high">
+        <img data-c="0.55 0.4" src="../assets/img/photos/basketball-kid.webp" srcset="../assets/img/photos/basketball-kid-640.webp 640w, ../assets/img/photos/basketball-kid.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="" data-name="Basketball" style="--fp:55% 40%" loading="lazy">
+        <img data-c="0.42 0.4" src="../assets/img/photos/codex-laptop.webp" srcset="../assets/img/photos/codex-laptop-640.webp 640w, ../assets/img/photos/codex-laptop.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="" data-name="Coding" style="--fp:42% 40%" loading="lazy">
+        <img data-c="0.5 0.35" src="../assets/img/photos/skating.webp" srcset="../assets/img/photos/skating-640.webp 640w, ../assets/img/photos/skating.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="" data-name="Figure skating" style="--fp:50% 35%" loading="lazy">
+        <img data-c="0.45 0.4" src="../assets/img/photos/music-band.webp" srcset="../assets/img/photos/music-band-640.webp 640w, ../assets/img/photos/music-band.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="" data-name="Music" style="--fp:45% 40%" loading="lazy">
+        <img data-c="0.33 0.4" src="../assets/img/photos/karate.webp" srcset="../assets/img/photos/karate-640.webp 640w, ../assets/img/photos/karate.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="" data-name="Karate" style="--fp:33% 40%" loading="lazy">
+        <img data-c="0.55 0.4" src="../assets/img/photos/gymnastics-horse.webp" srcset="../assets/img/photos/gymnastics-horse-640.webp 640w, ../assets/img/photos/gymnastics-horse.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="" data-name="Gymnastics" style="--fp:55% 40%" loading="lazy">
         <span class="pill__tag" id="pillTag">Football</span>
       </span>
       <span class="word__half">Land</span>
@@ -74,7 +75,7 @@
   </div>
 
   <div class="t t--blue t--intro">
-    <h1 id="h1">One pass for every kids' class in the city</h1>
+    <h1 id="h1">One pass for every club and class in the city</h1>
     <p>Football today, robotics tomorrow, art on Saturday. You pay once and see every visit in the app.</p>
     <div class="t__cta">
       <a class="btn btn--white btn--lg" href="#ceny">Get a pass</a>
@@ -89,8 +90,8 @@
   </a>
 
   <a class="t t--photo t--link" href="#kruzhki">
-    <img src="../assets/img/photos/music-band.webp" alt="Three boys singing and playing guitars" style="--fp:50% 12%" loading="lazy">
-    <span class="chip chip--tl"><b>Children aged 4 to 17</b></span>
+    <img data-c="0.52 0.35" src="../assets/img/photos/music-tile.webp" srcset="../assets/img/photos/music-tile-640.webp 640w, ../assets/img/photos/music-tile.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A boy playing guitar in a music studio" style="--fp:52% 35%" loading="lazy">
+    <span class="chip chip--tl"><b>For kids and adults</b></span>
   </a>
 
   <div class="t t--white t--qr">
@@ -132,51 +133,79 @@
   </div>
   <div class="bento bento--dirs">
     <a class="t t--photo t--link d-tall" href="#app">
-      <img src="../assets/img/photos/football-team.webp" alt="Boys in football kit celebrating a goal" style="--fp:50% 62%" loading="lazy">
-      <span class="chip"><b>Football</b><small>ages 5–14</small></span>
+      <img data-c="0.65 0.35" src="../assets/img/photos/football-team.webp" srcset="../assets/img/photos/football-team-640.webp 640w, ../assets/img/photos/football-team.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="675" alt="Boys in football kit celebrating a goal" style="--fp:65% 35%" loading="lazy">
+      <span class="chip"><b>Football</b></span>
     </a>
     <a class="t t--photo t--link d-tall" href="#app">
-      <img src="../assets/img/photos/codex-laptop.webp" alt="A teenager with a laptop in a coding class" style="--fp:45% 40%" loading="lazy">
-      <span class="chip"><b>Coding</b><small>Scratch, Python, Unity, ages 8–17</small></span>
+      <img data-c="0.42 0.4" src="../assets/img/photos/codex-laptop.webp" srcset="../assets/img/photos/codex-laptop-640.webp 640w, ../assets/img/photos/codex-laptop.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A boy in a CODEX hoodie coding on a laptop" style="--fp:42% 40%" loading="lazy">
+      <span class="chip"><b>Coding</b><small>Scratch, Python, Unity</small></span>
     </a>
     <a class="t t--photo t--link d-wide" href="#app">
-      <img src="../assets/img/photos/music-band.webp" alt="Boys singing into a microphone and playing guitars" style="--fp:50% 40%" loading="lazy">
+      <img data-c="0.45 0.4" src="../assets/img/photos/music-band.webp" srcset="../assets/img/photos/music-band-640.webp 640w, ../assets/img/photos/music-band.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A boy playing the dombra" style="--fp:45% 40%" loading="lazy">
       <span class="chip"><b>Music</b><small>guitar, vocals, drums, dombra</small></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/basketball-kid.webp" alt="A boy dribbling a basketball" style="--fp:50% 55%" loading="lazy">
-      <span class="chip"><b>Basketball</b><small>ages 7–17</small></span>
+      <img data-c="0.55 0.4" src="../assets/img/photos/basketball-kid.webp" srcset="../assets/img/photos/basketball-kid-640.webp 640w, ../assets/img/photos/basketball-kid.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A boy dribbling a basketball" style="--fp:55% 40%" loading="lazy">
+      <span class="chip"><b>Basketball</b></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/skating.webp" alt="A girl in a light blue dress on the ice" style="--fp:50% 48%" loading="lazy">
-      <span class="chip"><b>Figure skating</b><small>from age 4</small></span>
+      <img data-c="0.5 0.35" src="../assets/img/photos/skating.webp" srcset="../assets/img/photos/skating-640.webp 640w, ../assets/img/photos/skating.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A girl skating on an ice rink" style="--fp:50% 35%" loading="lazy">
+      <span class="chip"><b>Figure skating</b></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/gymnastics-horse.webp" alt="A boy exercising on a pommel horse" style="--fp:50% 40%" loading="lazy">
-      <span class="chip"><b>Gymnastics</b><small>ages 5–14</small></span>
+      <img data-c="0.55 0.4" src="../assets/img/photos/gymnastics-horse.webp" srcset="../assets/img/photos/gymnastics-horse-640.webp 640w, ../assets/img/photos/gymnastics-horse.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A boy exercising on a pommel horse" style="--fp:55% 40%" loading="lazy">
+      <span class="chip"><b>Gymnastics</b></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/karate.webp" alt="Children in kimonos practising a strike" style="--fp:50% 45%" loading="lazy">
-      <span class="chip"><b>Karate and martial arts</b><small>from age 4</small></span>
+      <img data-c="0.33 0.4" src="../assets/img/photos/karate.webp" srcset="../assets/img/photos/karate-640.webp 640w, ../assets/img/photos/karate.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A boy in a dobok kicking a pad" style="--fp:33% 40%" loading="lazy">
+      <span class="chip"><b>Karate and martial arts</b></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/volleyball.webp" alt="A girl receiving the ball in volleyball" style="--fp:45% 45%" loading="lazy">
-      <span class="chip"><b>Volleyball</b><small>ages 8–17</small></span>
+      <img data-c="0.45 0.4" src="../assets/img/photos/volleyball.webp" srcset="../assets/img/photos/volleyball-640.webp 640w, ../assets/img/photos/volleyball.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A girl receiving the ball in volleyball" style="--fp:45% 40%" loading="lazy">
+      <span class="chip"><b>Volleyball</b></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/reading.webp" alt="A boy with a book raises a finger — he has the answer" style="--fp:50% 40%" loading="lazy">
+      <img data-c="0.48 0.4" src="../assets/img/photos/reading.webp" srcset="../assets/img/photos/reading-640.webp 640w, ../assets/img/photos/reading.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A girl reading a book and pointing at a picture" style="--fp:48% 40%" loading="lazy">
       <span class="chip"><b>Languages and reading</b><small>English, Kazakh, speed reading</small></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/codex-cube.webp" alt="A boy solving a Rubik&#x27;s cube" style="--fp:50% 45%" loading="lazy">
-      <span class="chip"><b>Logic and chess</b><small>chess, Rubik's cube</small></span>
+      <img data-c="0.42 0.45" src="../assets/img/photos/codex-cube.webp" srcset="../assets/img/photos/codex-cube-640.webp 640w, ../assets/img/photos/codex-cube.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="670" alt="Teens and a teacher looking at a 3D model" style="--fp:42% 45%" loading="lazy">
+      <span class="chip"><b>Logic</b><small>Rubik's cube, puzzles</small></span>
     </a>
     <a class="t t--photo t--link " href="#app">
-      <img src="../assets/img/photos/swimming.webp" alt="A boy swimming front crawl in a pool" style="--fp:50% 45%" loading="lazy">
-      <span class="chip"><b>Swimming</b><small>from age 3</small></span>
+      <img data-c="0.65 0.5" src="../assets/img/photos/swimming.webp" srcset="../assets/img/photos/swimming-640.webp 640w, ../assets/img/photos/swimming.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="A boy swimming front crawl in a pool" style="--fp:65% 50%" loading="lazy">
+      <span class="chip"><b>Swimming</b></span>
+    </a>
+    <a class="t t--photo t--link d-wide" href="#app">
+      <img data-c="0.65 0.5" src="../assets/img/photos/tkd-class.webp" srcset="../assets/img/photos/tkd-class-640.webp 640w, ../assets/img/photos/tkd-class.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="675" alt="Kids in protective gear sparring under a coach" style="--fp:65% 50%" loading="lazy">
+      <span class="chip"><b>Taekwondo</b></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.45 0.4" src="../assets/img/photos/robotics.webp" srcset="../assets/img/photos/robotics-640.webp 640w, ../assets/img/photos/robotics.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A boy building a motorised robot" style="--fp:45% 40%" loading="lazy">
+      <span class="chip"><b>Robotics</b><small>construction kits and coding</small></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.5 0.45" src="../assets/img/photos/chess.webp" srcset="../assets/img/photos/chess-640.webp 640w, ../assets/img/photos/chess.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A girl and a boy at a chessboard" style="--fp:50% 45%" loading="lazy">
+      <span class="chip"><b>Chess</b></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.55 0.5" src="../assets/img/photos/early.webp" srcset="../assets/img/photos/early-640.webp 640w, ../assets/img/photos/early.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="670" alt="Little kids learning with a teacher at a table" style="--fp:55% 50%" loading="lazy">
+      <span class="chip"><b>Early development</b></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.45 0.4" src="../assets/img/photos/abacus.webp" srcset="../assets/img/photos/abacus-640.webp 640w, ../assets/img/photos/abacus.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A boy counts on an abacus" style="--fp:45% 40%" loading="lazy">
+      <span class="chip"><b>Mental arithmetic</b></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.3 0.4" src="../assets/img/photos/art-easel.webp" srcset="../assets/img/photos/art-easel-640.webp 640w, ../assets/img/photos/art-easel.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="670" alt="A girl painting at an easel" style="--fp:30% 40%" loading="lazy">
+      <span class="chip"><b>Drawing and painting</b></span>
+    </a>
+    <a class="t t--photo t--link " href="#app">
+      <img data-c="0.45 0.4" src="../assets/img/photos/violin.webp" srcset="../assets/img/photos/violin-640.webp 640w, ../assets/img/photos/violin.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="896" alt="A girl plays the violin" style="--fp:45% 40%" loading="lazy">
+      <span class="chip"><b>Violin and piano</b></span>
     </a>
   </div>
-  <p class="note-line">Also in the catalogue: ballet and dance, art and modelling, boxing, general fitness and science.</p>
+  <p class="note-line">Also in the catalogue: ballet and dance, modelling, boxing, general fitness and science.</p>
 </section>
 
 <!-- ============ РОДИТЕЛЯМ ============ -->
@@ -294,7 +323,7 @@
 <section class="block" id="kompaniyam" aria-labelledby="h-corp">
   <div class="bento bento--corp">
     <div class="t t--blue corp">
-      <h2 class="h2" id="h-corp">Classes for your employees' children</h2>
+      <h2 class="h2" id="h-corp">Clubs for employees and their kids</h2>
       <p class="corp__lead">The OkuLand corporate pass. Parents have peace of mind, and the company keeps its people by caring for their families.</p>
       <ul class="safe safe--light">
         <li>One contract and one invoice for all passes</li>
@@ -307,7 +336,7 @@
     <div class="t t--white about" id="o-nas">
       <h2 class="h3">Why OkuLand</h2>
       <p>“Oqu” means “to learn” in Kazakh. We bring the city's clubs and classes together in one app, so choosing is easy for parents and trying new things is fun for children. We started in Aktobe because we work in children's education ourselves.</p>
-      <p class="about__more">We welcome children aged 4 to 17, review safety complaints within 24 hours, and partners join for free.</p>
+      <p class="about__more">We welcome kids and adults, review safety complaints within 24 hours, and connect partners for free.</p>
     </div>
     <div class="t t--tint cities">
       <h2 class="h3">Where OkuLand works</h2>
@@ -331,8 +360,8 @@
       <p>Didn't find an answer? Write to hello@okuland.kz or see the <a href="../oferta.html">public offer (in Russian)</a>.</p>
     </div>
     <div class="t t--white faq">
-      <details><summary>What is OkuLand?</summary><p>An app with a single pass for kids' clubs and classes. You pay once and book your child with different partners: sport, languages, music, science, arts.</p></details>
-      <details><summary>What ages is it for?</summary><p>Children aged 4 to 17. Every class lists its age range, and the filter shows the right ones straight away.</p></details>
+      <details><summary>What is OkuLand?</summary><p>An app with one pass for clubs and classes. You pay once and book your child with different partners: sports, languages, music, science, arts.</p></details>
+      <details><summary>What ages is it for?</summary><p>For kids and adults. Every club shows its age range, and the filter shows the right ones at once.</p></details>
       <details><summary>How do I book my child in?</summary><p>Open the class page in the app, choose a time and tap “Book”. The coach scans the QR code at the door.</p></details>
       <details><summary>Can I cancel a booking?</summary><p>Yes, free of charge up to 2 hours before the start. If you cancel later or don't show up, the visit is used.</p></details>
       <details><summary>Who can drop off and pick up my child?</summary><p>A parent or an adult you added in the app as a trusted person. The coach won't hand your child to anyone else.</p></details>
@@ -372,7 +401,7 @@
         <a class="logo" href="#top" aria-label="OkuLand, home">
           <img class="logo__img" src="../assets/img/brand/okuland-logo-horizontal-white.svg" alt="OkuLand" width="148" height="40">
         </a>
-        <p>One pass for clubs and classes for children aged 4 to 17.</p>
+        <p>One pass for clubs and classes for kids and adults.</p>
       </div>
       <div class="ftr__cols">
         <div><h3>For parents</h3><a href="#kruzhki">Classes</a><a href="#ceny">Prices</a><a href="#faq">Questions and answers</a><a href="#app">Get the app</a></div>
@@ -388,6 +417,6 @@
   <a class="btn btn--coral btn--block btn--lg" href="#ceny">Get a pass</a>
 </div>
 
-<script src="../assets/v3/main.js?v=5"></script>
+<script src="../assets/v3/main.js?v=7"></script>
 </body>
 </html>

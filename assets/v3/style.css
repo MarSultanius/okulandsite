@@ -105,10 +105,10 @@ ol,ul{margin:0;padding:0;list-style:none}
 .t--link:hover .t__more::before{transform:rotate(45deg)}
 
 /* ---------- геройское бенто ---------- */
-.bento--hero{grid-template-rows:minmax(230px,1fr) minmax(230px,1fr) minmax(200px,auto);min-height:calc(100vh - var(--hdr) - var(--gut));min-height:calc(100dvh - var(--hdr) - var(--gut));padding-bottom:var(--gap)}
-.t--word{grid-column:span 4;grid-row:span 2;display:grid;place-items:center;container-type:inline-size}
+.bento--hero{grid-template-rows:auto auto minmax(190px,auto);padding-bottom:0}
+.t--word{grid-column:span 4;grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,2.2vw,30px);padding-block:clamp(24px,3vw,40px);container-type:inline-size}
 .word{--fs:9.2cqi;display:flex;align-items:center;gap:.07em;font:800 var(--fs)/.8 var(--display);letter-spacing:-.06em;text-transform:uppercase;user-select:none}
-.pill{position:relative;display:block;width:3.2em;height:2.1em;border-radius:999px;overflow:hidden;background:var(--navy);flex:none;margin:0 .05em}
+.pill{position:relative;display:block;width:3.4em;height:2.3em;border-radius:999px;overflow:hidden;background:var(--navy);flex:none;margin:0 .05em}
 .pill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%;opacity:0;transition:opacity .9s ease}
 .pill img.is-on{opacity:1}
 .pill__line{position:absolute;inset:0;background:var(--coral);z-index:2;opacity:0;pointer-events:none}
@@ -301,7 +301,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .dock{background:rgba(245,249,253,.92)}
 .h2,.t--intro h1,.step h3,.par__list b,.partner-t b,.app__h,.big,.plan__price,.t__over b,.mnav a,.sub>b{font-family:var(--display);font-weight:900;letter-spacing:-.025em}
 .h2{letter-spacing:-.03em}
-.word{font-weight:1000;letter-spacing:-.035em;--fs:11cqi}
+.word{font-weight:1000;letter-spacing:-.035em;--fs:12cqi}
 .word__half{color:var(--navy)}
 .word__half:last-child{color:var(--vs)}
 .t--word{background:#fff;border:1px solid var(--hair)}
@@ -536,3 +536,5 @@ p,li,dd,summary{text-wrap:pretty}
 
 /* Ссылка на демо в шапке: на 1080–1279 px места не хватает (особенно на казахском) — там демо есть ниже на странице */
 @media (max-width:1279px){.hdr__demo{display:none}}
+
+.big span{color:#005a96}

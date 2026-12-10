@@ -22,16 +22,11 @@
     if (reduce || !pill.animate) return;
     var dur = 2000;
     var vertical = phone.matches;
-    var cs = getComputedStyle(pill);
-    var W = cs.width, H = cs.height;
-    var size = vertical
-      ? [{ height: '2px', offset: 0 }, { height: '2px', offset: .14 }, { height: '10%', offset: .3 }, { height: (parseFloat(W) * .5) + 'px', offset: .58 }, { height: H, offset: 1 }]
-      : [{ width: '.02em', offset: 0 }, { width: '.02em', offset: .14 }, { width: '.16em', offset: .3 }, { width: H, offset: .58 }, { width: W, offset: 1 }];
-    if (vertical) size[3].height = Math.min(parseFloat(H), parseFloat(W) * .35) + 'px';
-    pill.animate(size, { duration: dur, easing: 'cubic-bezier(.45,0,.25,1)', fill: 'backwards' });
+    // только clip-path, без width/height: анимация не двигает вёрстку (CLS) и не вызывает перерасчёт
+    var thin = vertical ? 'inset(calc(50% - 1px) 0 round 999px)' : 'inset(0 calc(50% - 1px) round 999px)';
     pill.animate(
-      [{ clipPath: vertical ? 'inset(0 50% round 999px)' : 'inset(50% 0 round 999px)' }, { clipPath: 'inset(0 0 round 999px)', offset: .14 }, { clipPath: 'inset(0 0 round 999px)' }],
-      { duration: dur, fill: 'backwards' });
+      [{ clipPath: thin }, { clipPath: thin, offset: .14 }, { clipPath: 'inset(0 0 round 999px)', offset: .58 }, { clipPath: 'inset(0 0 round 999px)' }],
+      { duration: dur, easing: 'cubic-bezier(.45,0,.25,1)', fill: 'backwards' });
     line.animate([{ opacity: 1 }, { opacity: 1, offset: .16 }, { opacity: 0, offset: .34 }, { opacity: 0 }], { duration: dur, fill: 'backwards' });
     tag.animate([{ opacity: 0, transform: 'translate(-50%,8px)' }, { opacity: 0, offset: .78 }, { opacity: 1, transform: 'translate(-50%,0)' }], { duration: dur, easing: ease, fill: 'backwards' });
     halves.forEach(function (h, i) {
@@ -105,4 +100,18 @@
       var ok = f.querySelector('.form__ok'); if (ok) ok.hidden = false;
     });
   });
+})();
+
+/* фото: человек всегда в центре плитки, какой бы ни была её форма (data-c = центр человека в долях кадра) */
+(function () {
+  var imgs = [].slice.call(document.querySelectorAll('img[data-c]'));
+  function focus(img) {
+    var c = img.dataset.c.split(' ').map(Number), W = img.naturalWidth, H = img.naturalHeight, w = img.clientWidth, h = img.clientHeight;
+    if (!W || !w || !h) return;
+    var s = Math.max(w / W, h / H), dw = W * s - w, dh = H * s - h;
+    var pos = function (p, full, view, d) { return d > 0 ? Math.min(1, Math.max(0, (p * full * s - view / 2) / d)) * 100 : 50; };
+    img.style.objectPosition = pos(c[0], W, w, dw).toFixed(1) + '% ' + pos(c[1], H, h, dh).toFixed(1) + '%';
+  }
+  imgs.forEach(function (img) { if (img.complete) focus(img); else img.addEventListener('load', function () { focus(img); }); });
+  var t; window.addEventListener('resize', function () { cancelAnimationFrame(t); t = requestAnimationFrame(function () { imgs.forEach(focus); }); });
 })();
