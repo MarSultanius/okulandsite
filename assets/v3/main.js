@@ -73,24 +73,6 @@
   window.addEventListener('resize', function () { if (window.innerWidth > 1080) setMenu(false); });
 
   /* ---------- цены: на ребёнка / на семью ---------- */
-  var PRICES = { kids: { 1: 24990, 3: 64990, 6: 119990, 12: 199990 }, family: { 1: 39990, 3: 104990, 6: 194990, 12: 329990 } };
-  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
-  var seg = document.querySelectorAll('.seg button');
-  seg.forEach(function (b) {
-    b.addEventListener('click', function () {
-      seg.forEach(function (x) { x.setAttribute('aria-checked', x === b); });
-      var p = PRICES[b.dataset.plan];
-      document.querySelectorAll('[data-p]').forEach(function (el) { el.textContent = fmt(p[el.dataset.p]); });
-      document.querySelectorAll('[data-m]').forEach(function (el) {
-        var m = +el.dataset.m; el.textContent = fmt(Math.round(p[m] / m / 10) * 10);
-      });
-      document.querySelectorAll('[data-p3]').forEach(function (el) { el.textContent = fmt(p[3]); });
-      document.querySelectorAll('[data-v]').forEach(function (el) { el.textContent = b.dataset.plan === 'kids' ? T.visits : T.shared; });
-      document.querySelectorAll('[data-s]').forEach(function (el) { el.textContent = Math.round((1 - p[12] / (p[1] * 12)) * 100); });
-    });
-  });
-
-  /* ---------- формы: письмо с заполненными полями ---------- */
   document.querySelectorAll('form[data-mail]').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
