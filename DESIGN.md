@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: OkuLand
-description: Единый абонемент на детские кружки в Казахстане. Светлый, тёплый, фото-ведущий сайт для родителей 28+: два синих (Telegram Blue и Code Blue), скруглённый шрифт Nunito, pill-кнопки и купол юрты (шаңырақ) как фирменный мотив.
+description: Единый абонемент на детские кружки в Казахстане. Светлый, тёплый, фото-ведущий сайт для родителей 28+: два синих (Telegram Blue и Code Blue), системный шрифт интерфейса, pill-кнопки и купол юрты (шаңырақ) как фирменный мотив.
 
 colors:
   tg-blue: "#2AABEE"
@@ -18,8 +18,8 @@ colors:
   kaspi: "#F14635"
 
 typography:
-  display: { fontFamily: "Nunito", fontWeight: 900, sizes: "64 / 44 / 28 / 20 px" }
-  body: { fontFamily: "Nunito Sans", fontWeight: 400, fontSize: 17px, lineHeight: 1.6 }
+  display: { fontFamily: "system-ui", fontWeight: 700, sizes: "64 / 44 / 28 / 20 px" }
+  body: { fontFamily: "system-ui", fontWeight: 400, fontSize: 17px, lineHeight: 1.6 }
   numbers: { fontVariantNumeric: tabular-nums }
 
 rounded:

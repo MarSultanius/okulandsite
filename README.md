@@ -11,7 +11,7 @@
 
 ## Файлы
 - `assets/v3/style.css`, `assets/v3/main.js` — стили и скрипты (анимация первого экрана, меню, переключатель Kids / Family, формы).
-- `assets/v3/fonts/` — Nunito и Nunito Sans (OFL), подключены локально.
+- `assets/v3/fonts/` — архив прежней типографики. Сайт использует системные шрифты.
 - `assets/img/photos/` — фото, `assets/img/brand/` — логотипы.
 
 ## Что заменить перед запуском
@@ -26,7 +26,7 @@
 Первый экран построен на основе Wild Pill Hero — бесплатного дизайна с [MotionSites](https://motionsites.ai).
 
 ## Бренд
-Цвета, шрифты и логотипы — по брендбуку OkuLand: Telegram Blue `#2AABEE`, Code Blue `#007ACC`, шрифты Nunito и Nunito Sans. Логотипы в `assets/img/brand/`.
+Цвета, шрифты и логотипы — по брендбуку OkuLand: Telegram Blue `#2AABEE`, Code Blue `#007ACC`, системные шрифты SF Pro, Roboto и Segoe UI. Логотипы в `assets/img/brand/`.
 
 ## Языки: русский, казахский, английский
 
