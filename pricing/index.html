@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Выберите абонемент · OkuLand</title>
-<meta name="description" content="Выберите город и сравните стоимость занятий на 3, 6, 12 и 24 месяца.">
+<meta name="description" content="Абонементы OkuLand на 1, 3, 6, 12 и 24 месяца: «Стандарт» и «Плюс». Чем дольше срок, тем дешевле месяц.">
 <meta name="theme-color" content="#007ACC">
 <link rel="icon" href="/assets/img/brand/favicon-32.png" sizes="32x32">
 <link rel="icon" href="/assets/img/brand/okuland-symbol-blue.svg" type="image/svg+xml">
@@ -599,27 +599,11 @@ p,li,dd,summary{text-wrap:pretty}
 
 <main id="main" class="page"><section class="pricing">
  <div class="priceHero"><div class="choice"><h1>Выберите абонемент</h1>
- <label for="city">Ваш город</label><br><select id="city"><option data-group="0">Алматы</option><option data-group="0">Астана</option><option data-group="0">Костанай</option><option data-group="0">Атырау</option><option data-group="0">Актобе</option><option data-group="0">Уральск</option><option data-group="1">Шымкент</option><option data-group="1">Караганда</option><option data-group="1">Павлодар</option><option data-group="1">Семей</option><option data-group="1">Тараз</option><option data-group="2">Усть-Каменогорск</option><option data-group="2">Петропавловск</option><option data-group="2">Кокшетау</option><option data-group="2">Кызылорда</option><option data-group="3">Актау</option></select>
- <div id="types" data-names="Универсальный|Городской|Западный|Городской|Весь Казахстан, кроме Актау|Только выбранный город|Весь Казахстан, включая Актау|Только выбранный город"></div><b id="kind"></b><p id="scope" aria-live="polite"></p></div>
- <figure><img src="/assets/img/photos/basketball-kid-800.webp" alt=""></figure></div>
- <div class="passes" aria-live="polite"><article class="pass" data-term="3"><h2>3 месяца</h2>
-  <p><strong><span class="avg">48330</span> ₸</strong><br>в среднем за месяц</p>
-  <p class="sum">За весь срок<br><b><span class="total">144990</span> ₸</b></p>
-  <p>Дней заморозки · 0<br>При продлении · 30</p>
-  <a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="6"><h2>6 месяцев</h2>
-  <p><strong><span class="avg">32498</span> ₸</strong><br>в среднем за месяц</p>
-  <p class="sum">За весь срок<br><b><span class="total">194990</span> ₸</b></p>
-  <p>Дней заморозки · 0<br>При продлении · 45</p>
-  <a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="12"><h2>12 месяцев</h2>
-  <p><strong><span class="avg">18749</span> ₸</strong><br>в среднем за месяц</p>
-  <p class="sum">За весь срок<br><b><span class="total">224990</span> ₸</b></p>
-  <p>Дней заморозки · 30<br>При продлении · 60</p>
-  <a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="24"><h2>24 месяца</h2>
-  <p><strong><span class="avg">16666</span> ₸</strong><br>в среднем за месяц</p>
-  <p class="sum">За весь срок<br><b><span class="total">399990</span> ₸</b></p>
-  <p>Дней заморозки · 60<br>При продлении · 90</p>
-  <a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article></div>
- <aside>Цены из демоверсии. Сумма за месяц рассчитана для сравнения. В демо деньги не списываются. <a href="/oferta.html">Публичная оферта</a></aside></section></main>
+ <label for="city">Ваш город</label><br><select id="city"><option data-zone="0">Алматы</option><option data-zone="0">Астана</option><option data-zone="0">Шымкент</option><option data-zone="1">Актобе</option><option data-zone="1">Актау</option><option data-zone="1">Атырау</option><option data-zone="2">Караганда</option><option data-zone="2">Костанай</option><option data-zone="2">Кокшетау</option><option data-zone="2">Кызылорда</option><option data-zone="2">Павлодар</option><option data-zone="2">Петропавловск</option><option data-zone="2">Семей</option><option data-zone="2">Тараз</option><option data-zone="2">Уральск</option><option data-zone="2">Усть-Каменогорск</option></select>
+ <div id="types" role="group" aria-label="Тип абонемента"><button type="button" value="std" aria-pressed="true">Стандарт</button><button type="button" value="plus" aria-pressed="false">Плюс</button></div><p id="scope" aria-live="polite">Все кружки и секции каталога: до 3 занятий в день и 12 в неделю. Цены для городов: Алматы, Астана, Шымкент.</p></div>
+ <figure><img src="/assets/img/photos/basketball-kid-800.webp" alt="" width="800" height="600"></figure></div>
+ <div class="passes" aria-live="polite"><article class="pass" data-term="1"><h2>1 месяц</h2><p><strong>74 990 ₸</strong><br>в месяц при оплате сразу</p><p class="sum">Сразу<br><b>74 990 ₸</b></p><p class="inst">Только оплата сразу</p><ul class="perks"><li>Без заморозки</li><li>2 гостевых занятия для друзей</li></ul><a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="3"><h2>3 месяца</h2><p><strong>66 663 ₸</strong><br>в месяц при оплате сразу</p><p class="sum">Сразу<br><b>199 990 ₸</b></p><p class="inst">Только оплата сразу</p><ul class="perks"><li>Заморозка · 7 дней</li><li>2 гостевых занятия для друзей</li></ul><a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="6"><h2>6 месяцев</h2><p><strong>51 665 ₸</strong><br>в месяц при оплате сразу</p><p class="sum">Сразу<br><b>309 990 ₸</b></p><p class="inst">В рассрочку · 329 990 ₸<br>54 998 ₸ × 6 мес.</p><ul class="perks"><li>Заморозка · 14 дней</li><li>2 гостевых занятия для друзей</li></ul><a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass pass--best" data-term="12"><h2>12 месяцев</h2><span class="badge">Выгоднее всего</span><p><strong>37 499 ₸</strong><br>в месяц при оплате сразу</p><p class="sum">Сразу<br><b>449 990 ₸</b></p><p class="inst">В рассрочку · 499 990 ₸<br>41 666 ₸ × 12 мес.</p><ul class="perks"><li>Заморозка · 30 дней</li><li>2 гостевых занятия для друзей</li><li>Месяц на 50% дешевле, чем по месячному</li></ul><a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article><article class="pass" data-term="24"><h2>24 месяца</h2><p><strong>34 583 ₸</strong><br>в месяц при оплате сразу</p><p class="sum">Сразу<br><b>829 990 ₸</b></p><p class="inst">Только оплата сразу</p><ul class="perks"><li>Заморозка · 60 дней</li><li>2 гостевых занятия для друзей</li><li>Месяц на 54% дешевле, чем по месячному</li></ul><a class="action" href="https://okuland.expo.app/">Открыть демо ↗</a></article></div>
+ <aside>Цены из демоверсии, с НДС. Сумма в месяц рассчитана для сравнения. 24 месяца — только при оплате сразу. В демо деньги не списываются. <a href="/oferta.html">Публичная оферта</a></aside></section></main>
  <footer class="ftr">
   <div class="ftr__box">
     <div class="ftr__top">

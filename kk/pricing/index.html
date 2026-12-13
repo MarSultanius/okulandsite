@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; require-trusted-types-for 'script'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Абонемент таңдаңыз · OkuLand</title>
-<meta name="description" content="Қалаңызды таңдап, 3, 6, 12 және 24 айлық абонементтерді салыстырыңыз.">
+<meta name="description" content="OkuLand абонементтері 1, 3, 6, 12 және 24 айға: «Стандарт» және «Плюс». Мерзім ұзағырақ болса, ай арзанырақ.">
 <meta name="theme-color" content="#007ACC">
 <link rel="icon" href="/assets/img/brand/favicon-32.png" sizes="32x32">
 <link rel="icon" href="/assets/img/brand/okuland-symbol-blue.svg" type="image/svg+xml">
@@ -599,27 +599,11 @@ p,li,dd,summary{text-wrap:pretty}
 
 <main id="main" class="page"><section class="pricing">
  <div class="priceHero"><div class="choice"><h1>Абонемент таңдаңыз</h1>
- <label for="city">Қалаңыз</label><br><select id="city"><option data-group="0">Алматы</option><option data-group="0">Астана</option><option data-group="0">Костанай</option><option data-group="0">Атырау</option><option data-group="0">Актобе</option><option data-group="0">Уральск</option><option data-group="1">Шымкент</option><option data-group="1">Караганда</option><option data-group="1">Павлодар</option><option data-group="1">Семей</option><option data-group="1">Тараз</option><option data-group="2">Усть-Каменогорск</option><option data-group="2">Петропавловск</option><option data-group="2">Кокшетау</option><option data-group="2">Кызылорда</option><option data-group="3">Актау</option></select>
- <div id="types" data-names="Әмбебап|Қалалық|Батыс|Қалалық|Ақтаудан басқа бүкіл Қазақстан|Тек таңдалған қала|Ақтауды қоса алғанда бүкіл Қазақстан|Тек таңдалған қала"></div><b id="kind"></b><p id="scope" aria-live="polite"></p></div>
- <figure><img src="/assets/img/photos/basketball-kid-800.webp" alt=""></figure></div>
- <div class="passes" aria-live="polite"><article class="pass" data-term="3"><h2>3 ай</h2>
-  <p><strong><span class="avg">48330</span> ₸</strong><br>айлық орташа баға</p>
-  <p class="sum">Толық құны<br><b><span class="total">144990</span> ₸</b></p>
-  <p>Мұздату күндері · 0<br>Ұзартқанда · 30</p>
-  <a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="6"><h2>6 ай</h2>
-  <p><strong><span class="avg">32498</span> ₸</strong><br>айлық орташа баға</p>
-  <p class="sum">Толық құны<br><b><span class="total">194990</span> ₸</b></p>
-  <p>Мұздату күндері · 0<br>Ұзартқанда · 45</p>
-  <a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="12"><h2>12 ай</h2>
-  <p><strong><span class="avg">18749</span> ₸</strong><br>айлық орташа баға</p>
-  <p class="sum">Толық құны<br><b><span class="total">224990</span> ₸</b></p>
-  <p>Мұздату күндері · 30<br>Ұзартқанда · 60</p>
-  <a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="24"><h2>24 ай</h2>
-  <p><strong><span class="avg">16666</span> ₸</strong><br>айлық орташа баға</p>
-  <p class="sum">Толық құны<br><b><span class="total">399990</span> ₸</b></p>
-  <p>Мұздату күндері · 60<br>Ұзартқанда · 90</p>
-  <a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article></div>
- <aside>Бағалар демо нұсқадан алынған. Айлық орташа баға салыстыру үшін көрсетілген. Демода ақша алынбайды. <a href="/oferta.html">Жария оферта</a></aside></section></main>
+ <label for="city">Сіздің қалаңыз</label><br><select id="city"><option data-zone="0">Алматы</option><option data-zone="0">Астана</option><option data-zone="0">Шымкент</option><option data-zone="1">Ақтөбе</option><option data-zone="1">Ақтау</option><option data-zone="1">Атырау</option><option data-zone="2">Қарағанды</option><option data-zone="2">Қостанай</option><option data-zone="2">Көкшетау</option><option data-zone="2">Қызылорда</option><option data-zone="2">Павлодар</option><option data-zone="2">Петропавл</option><option data-zone="2">Семей</option><option data-zone="2">Тараз</option><option data-zone="2">Орал</option><option data-zone="2">Өскемен</option></select>
+ <div id="types" role="group" aria-label="Абонемент түрі"><button type="button" value="std" aria-pressed="true">Стандарт</button><button type="button" value="plus" aria-pressed="false">Плюс</button></div><p id="scope" aria-live="polite">Каталогтағы барлық үйірмелер мен секциялар: күніне 3 және аптасына 12 сабаққа дейін. Қалалар үшін бағалар: Алматы, Астана, Шымкент.</p></div>
+ <figure><img src="/assets/img/photos/basketball-kid-800.webp" alt="" width="800" height="600"></figure></div>
+ <div class="passes" aria-live="polite"><article class="pass" data-term="1"><h2>1 ай</h2><p><strong>74 990 ₸</strong><br>бірден төлегенде айына</p><p class="sum">Бірден<br><b>74 990 ₸</b></p><p class="inst">Тек бірден төлеу</p><ul class="perks"><li>Мұздатусыз</li><li>Достарға 2 қонақ сабақ</li></ul><a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="3"><h2>3 ай</h2><p><strong>66 663 ₸</strong><br>бірден төлегенде айына</p><p class="sum">Бірден<br><b>199 990 ₸</b></p><p class="inst">Тек бірден төлеу</p><ul class="perks"><li>Мұздату · 7 күн</li><li>Достарға 2 қонақ сабақ</li></ul><a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="6"><h2>6 ай</h2><p><strong>51 665 ₸</strong><br>бірден төлегенде айына</p><p class="sum">Бірден<br><b>309 990 ₸</b></p><p class="inst">Бөліп төлеу · 329 990 ₸<br>54 998 ₸ × 6 ай</p><ul class="perks"><li>Мұздату · 14 күн</li><li>Достарға 2 қонақ сабақ</li></ul><a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass pass--best" data-term="12"><h2>12 ай</h2><span class="badge">Ең тиімді</span><p><strong>37 499 ₸</strong><br>бірден төлегенде айына</p><p class="sum">Бірден<br><b>449 990 ₸</b></p><p class="inst">Бөліп төлеу · 499 990 ₸<br>41 666 ₸ × 12 ай</p><ul class="perks"><li>Мұздату · 30 күн</li><li>Достарға 2 қонақ сабақ</li><li>Айлық абонементтен айына 50% арзан</li></ul><a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article><article class="pass" data-term="24"><h2>24 ай</h2><p><strong>34 583 ₸</strong><br>бірден төлегенде айына</p><p class="sum">Бірден<br><b>829 990 ₸</b></p><p class="inst">Тек бірден төлеу</p><ul class="perks"><li>Мұздату · 60 күн</li><li>Достарға 2 қонақ сабақ</li><li>Айлық абонементтен айына 54% арзан</li></ul><a class="action" href="https://okuland.expo.app/">Демоны ашу ↗</a></article></div>
+ <aside>Бағалар демо нұсқадан алынған, ҚҚС-пен. Айлық баға салыстыру үшін көрсетілген. 24 ай — тек бірден төлегенде. Демода ақша алынбайды. <a href="/oferta.html">Жария оферта</a></aside></section></main>
  <footer class="ftr">
   <div class="ftr__box">
     <div class="ftr__top">
