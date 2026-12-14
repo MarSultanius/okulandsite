@@ -17,7 +17,7 @@
 .pass strong{font-size:clamp(26px,2.1vw,34px);letter-spacing:-.04em;white-space:nowrap;line-height:1.1;font-variant-numeric:tabular-nums}
 .pass p{font-size:16px;line-height:1.45}
 .pass .sum{border-top:1px solid #b4d7ed;padding-top:16px}
-.pass .action{margin-top:auto;text-align:center;background:#e6f4ff;color:#0064ab;border-radius:16px;padding:14px;font-weight:600}
+.pass .action{border:0;font:inherit;cursor:not-allowed;opacity:1;margin-top:auto;text-align:center;background:#e6f4ff;color:#0064ab;border-radius:16px;padding:14px;font-weight:600}
 .pass{position:relative}
 .pass--best{background:#006db9;color:#fff;border-color:#006db9}
 .pass--best .action{background:white}
