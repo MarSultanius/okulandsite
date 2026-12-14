@@ -78,7 +78,7 @@
       e.preventDefault();
       var lines = [];
       new FormData(f).forEach(function (v, k) { lines.push(k + ': ' + v); });
-      location.href = 'mailto:hello@okuland.kz?subject=' + encodeURIComponent(f.dataset.mail) + '&body=' + encodeURIComponent(lines.join('\n'));
+      location.href = 'mailto:support@okuland.app?subject=' + encodeURIComponent(f.dataset.mail) + '&body=' + encodeURIComponent(lines.join('\n'));
       var ok = f.querySelector('.form__ok'); if (ok) ok.hidden = false;
     });
   });
