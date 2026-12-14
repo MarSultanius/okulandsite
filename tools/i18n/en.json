@@ -340,5 +340,15 @@
   "65 416 ₸": "65 416 ₸",
   "в месяц × 24 мес. · всего 1 569 990 ₸": "a month × 24 mo · 1 569 990 ₸ in total",
   "· 54 166 ₸ в месяц": "· 54 166 ₸ a month",
-  "Цены из демоверсии, с НДС. Сумма в месяц рассчитана для сравнения. Рассрочка — через банк-партнёр. В демо деньги не списываются.": "Demo prices, VAT included. The monthly amount is shown for comparison. Instalments are arranged through a partner bank. No money is charged in the demo."
+  "Цены из демоверсии, с НДС. Сумма в месяц рассчитана для сравнения. Рассрочка — через банк-партнёр. В демо деньги не списываются.": "Demo prices, VAT included. The monthly amount is shown for comparison. Instalments are arranged through a partner bank. No money is charged in the demo.",
+  "Плавание, 16:02. Вход подтверждён по лицу": "Swimming, 16:02. Check-in confirmed by face",
+  "Вход по лицу, без QR-кодов.": "Face check-in, no QR codes.",
+  "Отметка по лицу": "Face check-in",
+  "На входе педагог отметит ребёнка по лицу с проверкой liveness, а вам придёт уведомление, что ребёнок на занятии.": "At the door the teacher checks your child in by face with a liveness check, and you get a notification that your child is in class.",
+  "Отмечаете детей по лицу (liveness) с телефона и получаете оплату по акту.": "You check children in by face (liveness) from your phone and get paid against a statement.",
+  "Откройте карточку кружка в приложении, выберите время и нажмите «Записаться». На входе педагог отметит ребёнка по лицу (liveness).": "Open the class page in the app, choose a time and tap “Book”. At the door the teacher checks your child in by face (liveness).",
+  "Более 100 секций и кружков на выбор: до 3 занятий в день и 12 в неделю. Цены для городов: Алматы, Астана, Шымкент.": "Over 100 clubs and classes to choose from: up to 3 a day and 12 a week. Prices for: Almaty, Astana, Shymkent.",
+  "Более 100 секций и кружков": "Over 100 clubs and classes",
+  "Более 300 секций и кружков на выбор — втрое больше, чем в «Стандарте». До 3 занятий в день и 16 в неделю.": "Over 300 clubs and classes to choose from — three times more than Standard. Up to 3 a day and 16 a week.",
+  "Более 300 секций и кружков": "Over 300 clubs and classes"
 }

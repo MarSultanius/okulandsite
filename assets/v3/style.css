@@ -463,6 +463,16 @@ ol,ul{margin:0;padding:0;list-style:none}
 .doc ol.num{list-style:none;padding:0;display:grid;gap:10px}
 .doc ol.num li{padding-left:3.2em;position:relative}
 .doc ol.num li>span:first-child{position:absolute;left:0;font-weight:700;color:var(--vs);font-variant-numeric:tabular-nums}
+.doc dl.terms{display:grid;gap:10px;margin:0}
+.doc dl.terms dt{font-weight:800}
+.doc dl.terms dd{margin:0 0 6px;color:var(--ink-2)}
+.doc h3{font-size:18px;margin:24px 0 10px}
+.doc ol.num li.lvl3{padding-left:4.4em}
+.doc__tbl{overflow-x:auto;margin:4px 0 8px;border:1px solid var(--hair);border-radius:16px}
+.doc__tbl table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+.doc__tbl caption{text-align:left;padding:12px 14px 4px;font-weight:700;color:var(--ink-2)}
+.doc__tbl th,.doc__tbl td{padding:7px 14px;text-align:right;border-top:1px solid var(--hair)}
+.doc__tbl th:first-child,.doc__tbl td:first-child{text-align:left}
 .doc__note{margin-top:32px;padding:16px 18px;border-radius:16px;background:var(--tint);font-size:15px;color:var(--ink-2)}
 .ftr__bot--solo{padding-top:0}
 @media (max-width:1080px){.hdr__end--doc{display:flex}.hdr__end--doc .btn{display:none}}
