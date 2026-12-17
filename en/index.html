@@ -146,7 +146,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 
 /* шаги */
 .bento--3>.t{grid-column:span 2}
-.step{display:flex;flex-direction:column}
+.step{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
 .step__n{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:999px;background:var(--navy);color:var(--cream);font:700 19px/1 var(--display)}
 .t--coral .step__n{background:var(--navy)}
 .step h3{font:700 22px/1.2 var(--display);letter-spacing:-.03em;margin:20px 0 8px}
@@ -219,7 +219,8 @@ ol,ul{margin:0;padding:0;list-style:none}
 .store svg{width:26px;height:26px}
 .store small{display:block;font-weight:500;font-size:12px;color:var(--cream-2)}
 .partner-t{grid-column:span 2;gap:10px;justify-content:center}
-.partner-t .t__more{margin-top:16px}
+.partner-t p{font-size:17px;line-height:1.5;color:#f1f5f9;margin:4px 0 0}
+.partner-t .t__more{margin-top:10px;min-height:44px}
 .partner-t small{font-size:15px;font-weight:600;color:var(--cream-2)}
 .partner-t b{font:700 clamp(22px,2vw,30px)/1.15 var(--display);letter-spacing:-.035em}
 
@@ -255,7 +256,7 @@ ol,ul{margin:0;padding:0;list-style:none}
   .bento--plans>.plan--best{order:-1}
   .par,.phone-t,.faq-t,.faq,.app-t,.partner-t{grid-column:span 6}
   .bento--3>.t{grid-column:span 6;min-height:0}
-  .step h3{margin-top:28px}
+  .step h3{margin-top:16px}
 }
 @media (max-width:720px){
   :root{--hdr:64px;--r:26px;--gap:10px}
@@ -920,7 +921,9 @@ p,li,dd,summary{text-wrap:pretty}
     </div>
     <a class="t t--dark t--link partner-t" href="#partner-form">
       <small>For clubs and studios</small>
-      <b>Join OkuLand with your class for free</b>
+      <b>Tell families about your classes</b>
+      <p>What will children try in their first class? Which ages is the group for? These details help families choose a class together.</p>
+      <p>Add your schedule and show which groups have room. Joining OkuLand is free.</p>
       <span class="t__more">Apply</span>
     </a>
   </div>
